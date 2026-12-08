@@ -3,15 +3,92 @@ window.SPORTS_DATA = {
     "label": "Football",
     "matches": [
       {
-        "home": "Tottenham Hotspur FC",
-        "away": "Arsenal FC",
+        "home": "Liverpool FC",
+        "away": "Leeds United FC",
         "league": "Premier League",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T16:30:00Z",
-        "lam": 0.83,
-        "mu": 1.71,
-        "md": 14,
-        "insight": "Round 14. Expected goals: 0.83-1.71."
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T15:00:00Z",
+        "lam": 1.77,
+        "mu": 1.05,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.77-1.05."
+      },
+      {
+        "home": "Fulham FC",
+        "away": "Brentford FC",
+        "league": "Premier League",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T15:00:00Z",
+        "lam": 1.25,
+        "mu": 1.41,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.25-1.41."
+      },
+      {
+        "home": "Manchester City FC",
+        "away": "Chelsea FC",
+        "league": "Premier League",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T17:30:00Z",
+        "lam": 2.26,
+        "mu": 1.1,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 2.26-1.10."
+      },
+      {
+        "home": "Sunderland AFC",
+        "away": "Nottingham Forest FC",
+        "league": "Premier League",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T14:00:00Z",
+        "lam": 1.02,
+        "mu": 1.03,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.02-1.03."
+      },
+      {
+        "home": "Brighton & Hove Albion FC",
+        "away": "Everton FC",
+        "league": "Premier League",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T14:00:00Z",
+        "lam": 1.58,
+        "mu": 0.87,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.58-0.87."
+      },
+      {
+        "home": "Arsenal FC",
+        "away": "AFC Bournemouth",
+        "league": "Premier League",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T14:00:00Z",
+        "lam": 1.91,
+        "mu": 0.74,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.91-0.74."
+      },
+      {
+        "home": "Crystal Palace FC",
+        "away": "Manchester United FC",
+        "league": "Premier League",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T19:00:00Z",
+        "lam": 1.51,
+        "mu": 1.59,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.51-1.59."
+      },
+      {
+        "home": "Hull City AFC",
+        "away": "Tottenham Hotspur FC",
+        "league": "Premier League",
+        "date": "Mon 12.14",
+        "kickoff": "2026-12-14T20:00:00Z",
+        "lam": 1.52,
+        "mu": 0.87,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.52-0.87."
       },
       {
         "home": "Millwall FC",
@@ -20,9 +97,9 @@ window.SPORTS_DATA = {
         "date": "Tue 12.08",
         "kickoff": "2026-12-08T19:45:00Z",
         "lam": 1.28,
-        "mu": 1.21,
+        "mu": 1.19,
         "md": 20,
-        "insight": "Round 20. Expected goals: 1.28-1.21."
+        "insight": "Round 20. Expected goals: 1.28-1.19."
       },
       {
         "home": "West Ham United FC",
@@ -30,10 +107,10 @@ window.SPORTS_DATA = {
         "league": "Championship",
         "date": "Tue 12.08",
         "kickoff": "2026-12-08T20:00:00Z",
-        "lam": 2.05,
-        "mu": 1.58,
+        "lam": 2.01,
+        "mu": 1.49,
         "md": 20,
-        "insight": "Round 20. Expected goals: 2.05-1.58."
+        "insight": "Round 20. Expected goals: 2.01-1.49."
       },
       {
         "home": "Southampton FC",
@@ -41,54 +118,153 @@ window.SPORTS_DATA = {
         "league": "Championship",
         "date": "Wed 12.09",
         "kickoff": "2026-12-09T20:00:00Z",
-        "lam": 1.93,
-        "mu": 1.11,
+        "lam": 1.92,
+        "mu": 1.14,
         "md": 20,
-        "insight": "Round 20. Expected goals: 1.93-1.11."
+        "insight": "Round 20. Expected goals: 1.92-1.14."
+      },
+      {
+        "home": "Udinese Calcio",
+        "away": "Frosinone Calcio",
+        "league": "Serie A",
+        "date": "Fri 12.11",
+        "kickoff": "2026-12-11T19:45:00Z",
+        "lam": 1.59,
+        "mu": 2.11,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.59-2.11."
+      },
+      {
+        "home": "Cagliari Calcio",
+        "away": "Venezia FC",
+        "league": "Serie A",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T14:00:00Z",
+        "lam": 1.29,
+        "mu": 0.81,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.29-0.81."
+      },
+      {
+        "home": "SS Lazio",
+        "away": "AS Roma",
+        "league": "Serie A",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T11:30:00Z",
+        "lam": 1.14,
+        "mu": 1.43,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.14-1.43."
+      },
+      {
+        "home": "FC Internazionale Milano",
+        "away": "Torino FC",
+        "league": "Serie A",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T14:00:00Z",
+        "lam": 2.77,
+        "mu": 0.87,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 2.77-0.87."
+      },
+      {
+        "home": "SSC Napoli",
+        "away": "AC Milan",
+        "league": "Serie A",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T19:45:00Z",
+        "lam": 1.28,
+        "mu": 1.11,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 1.28-1.11."
       },
       {
         "home": "Juventus FC",
-        "away": "Udinese Calcio",
+        "away": "AC Monza",
         "league": "Serie A",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T17:00:00Z",
-        "lam": 1.8,
-        "mu": 0.79,
-        "md": 14,
-        "insight": "Round 14. Expected goals: 1.80-0.79."
+        "date": "Mon 12.14",
+        "kickoff": "2026-12-14T19:45:00Z",
+        "lam": 2.24,
+        "mu": 0.82,
+        "md": 15,
+        "insight": "Round 15. Expected goals: 2.24-0.82."
       },
       {
-        "home": "Venezia FC",
-        "away": "US Sassuolo Calcio",
-        "league": "Serie A",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T17:30:00Z",
-        "lam": 1.04,
-        "mu": 1.38,
-        "md": 14,
-        "insight": "Round 14. Expected goals: 1.04-1.38."
-      },
-      {
-        "home": "ACF Fiorentina",
-        "away": "Cagliari Calcio",
-        "league": "Serie A",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T19:45:00Z",
-        "lam": 1.5,
-        "mu": 1.02,
-        "md": 14,
-        "insight": "Round 14. Expected goals: 1.50-1.02."
-      },
-      {
-        "home": "Olympique de Marseille",
-        "away": "OGC Nice",
-        "league": "Ligue 1",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T19:45:00Z",
-        "lam": 2.07,
-        "mu": 1.24,
+        "home": "VfB Stuttgart",
+        "away": "1. FC Union Berlin",
+        "league": "Bundesliga",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T14:30:00Z",
+        "lam": 2.38,
+        "mu": 0.93,
         "md": 13,
-        "insight": "Round 13. Expected goals: 2.07-1.24."
+        "insight": "Round 13. Expected goals: 2.38-0.93."
+      },
+      {
+        "home": "Borussia Dortmund",
+        "away": "FC Augsburg",
+        "league": "Bundesliga",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T14:30:00Z",
+        "lam": 2.27,
+        "mu": 0.89,
+        "md": 13,
+        "insight": "Round 13. Expected goals: 2.27-0.89."
+      },
+      {
+        "home": "Borussia Mönchengladbach",
+        "away": "Eintracht Frankfurt",
+        "league": "Bundesliga",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T17:30:00Z",
+        "lam": 1.71,
+        "mu": 1.75,
+        "md": 13,
+        "insight": "Round 13. Expected goals: 1.71-1.75."
+      },
+      {
+        "home": "SV Werder Bremen",
+        "away": "Bayer 04 Leverkusen",
+        "league": "Bundesliga",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T18:30:00Z",
+        "lam": 1.38,
+        "mu": 1.95,
+        "md": 13,
+        "insight": "Round 13. Expected goals: 1.38-1.95."
+      },
+      {
+        "home": "Paris Saint-Germain FC",
+        "away": "Paris FC",
+        "league": "Ligue 1",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T16:15:00Z",
+        "lam": 2.06,
+        "mu": 0.89,
+        "md": 14,
+        "insight": "Round 14. Expected goals: 2.06-0.89."
+      },
+      {
+        "home": "Le Havre AC",
+        "away": "Le Mans FC",
+        "league": "Ligue 1",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T19:45:00Z",
+        "lam": 1.21,
+        "mu": 1.48,
+        "md": 14,
+        "insight": "Round 14. Expected goals: 1.21-1.48."
+      },
+      {
+        "home": "Olympique Lyonnais",
+        "away": "Olympique de Marseille",
+        "league": "Ligue 1",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T19:45:00Z",
+        "lam": 1.65,
+        "mu": 1.48,
+        "md": 14,
+        "insight": "Round 14. Expected goals: 1.65-1.48."
       },
       {
         "home": "FC Utrecht",
@@ -96,10 +272,10 @@ window.SPORTS_DATA = {
         "league": "Eredivisie",
         "date": "Sat 12.12",
         "kickoff": "2026-12-12T15:30:00Z",
-        "lam": 1.87,
-        "mu": 1.29,
+        "lam": 1.83,
+        "mu": 1.28,
         "md": 16,
-        "insight": "Round 16. Expected goals: 1.87-1.29."
+        "insight": "Round 16. Expected goals: 1.83-1.28."
       },
       {
         "home": "SC Heerenveen",
@@ -107,133 +283,114 @@ window.SPORTS_DATA = {
         "league": "Eredivisie",
         "date": "Sat 12.12",
         "kickoff": "2026-12-12T17:45:00Z",
-        "lam": 1.91,
-        "mu": 1.37,
+        "lam": 1.92,
+        "mu": 1.39,
         "md": 16,
-        "insight": "Round 16. Expected goals: 1.91-1.37."
+        "insight": "Round 16. Expected goals: 1.92-1.39."
       },
       {
-        "home": "Charlotte FC",
-        "away": "FC Cincinnati",
+        "home": "New England Revolution",
+        "away": "Charlotte FC",
         "league": "MLS",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T17:00:00Z",
-        "lam": 2.0,
-        "mu": 1.37,
-        "mkt": {
-          "1": 2.03,
-          "X": 3.95,
-          "2": 3.14
-        },
-        "mkt_ou": {
-          "line": 2.5,
-          "over": 1.35,
-          "under": 3.15
-        },
-        "mkt_ah": {
-          "line": -0.5,
-          "home": 2.05,
-          "away": 1.79
-        },
-        "insight": "Expected goals: 2.00-1.37."
-      },
-      {
-        "home": "FC Dallas",
-        "away": "St. Louis City SC",
-        "league": "MLS",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T20:45:00Z",
-        "lam": 1.95,
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T23:30:00Z",
+        "lam": 1.47,
         "mu": 1.39,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 1.95-1.39."
+        "insight": "Expected goals: 1.47-1.39."
       },
       {
         "home": "Vancouver Whitecaps FC",
-        "away": "San Jose Earthquakes",
+        "away": "St. Louis City SC",
         "league": "MLS",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T23:30:00Z",
-        "lam": 2.43,
-        "mu": 1.04,
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T02:00:00Z",
+        "lam": 2.22,
+        "mu": 1.08,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 2.43-1.04."
-      },
-      {
-        "home": "River Plate",
-        "away": "Independiente",
-        "league": "Argentina",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T22:00:00Z",
-        "lam": 1.41,
-        "mu": 0.78,
-        "mkt": null,
-        "mkt_ou": null,
-        "mkt_ah": null,
-        "insight": "Expected goals: 1.41-0.78."
+        "insight": "Expected goals: 2.22-1.08."
       },
       {
         "home": "Rosario Central",
-        "away": "Boca Juniors",
+        "away": "River Plate",
         "league": "Argentina",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T01:00:00Z",
-        "lam": 1.0,
-        "mu": 1.02,
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T22:00:00Z",
+        "lam": 1.17,
+        "mu": 1.09,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 1.00-1.02."
+        "insight": "Expected goals: 1.17-1.09."
       },
       {
-        "home": "Kristiansund BK",
-        "away": "Lillestrom",
+        "home": "SK Brann",
+        "away": "Aalesund",
         "league": "Norway",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T16:00:00Z",
-        "lam": 1.17,
-        "mu": 1.46,
-        "mkt": {
-          "1": 2.8,
-          "X": 3.8,
-          "2": 2.15
-        },
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T16:00:00Z",
+        "lam": 3.12,
+        "mu": 1.4,
+        "mkt": null,
         "mkt_ou": null,
-        "mkt_ah": {
-          "line": 0.0,
-          "home": 2.17,
-          "away": 1.7
-        },
-        "insight": "Expected goals: 1.17-1.46."
+        "mkt_ah": null,
+        "insight": "Expected goals: 3.12-1.40."
       },
       {
-        "home": "HamKam",
-        "away": "Sandefjord",
+        "home": "Fredrikstad FK",
+        "away": "Molde",
         "league": "Norway",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:15:00Z",
-        "lam": 1.43,
-        "mu": 1.38,
-        "mkt": {
-          "1": 2.37,
-          "X": 3.6,
-          "2": 2.57
-        },
-        "mkt_ou": {
-          "line": 2.5,
-          "over": 1.54,
-          "under": 2.28
-        },
-        "mkt_ah": {
-          "line": 0.0,
-          "home": 1.91,
-          "away": 1.91
-        },
-        "insight": "Expected goals: 1.43-1.38."
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T16:00:00Z",
+        "lam": 1.45,
+        "mu": 1.7,
+        "mkt": null,
+        "mkt_ou": null,
+        "mkt_ah": null,
+        "insight": "Expected goals: 1.45-1.70."
+      },
+      {
+        "home": "Viking FK",
+        "away": "HamKam",
+        "league": "Norway",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T16:00:00Z",
+        "lam": 3.19,
+        "mu": 0.95,
+        "mkt": null,
+        "mkt_ou": null,
+        "mkt_ah": null,
+        "insight": "Expected goals: 3.19-0.95."
+      },
+      {
+        "home": "Lillestrom",
+        "away": "Tromso",
+        "league": "Norway",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T16:00:00Z",
+        "lam": 1.39,
+        "mu": 1.3,
+        "mkt": null,
+        "mkt_ou": null,
+        "mkt_ah": null,
+        "insight": "Expected goals: 1.39-1.30."
+      },
+      {
+        "home": "Sandefjord",
+        "away": "Vålerenga",
+        "league": "Norway",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T16:00:00Z",
+        "lam": 2.03,
+        "mu": 1.39,
+        "mkt": null,
+        "mkt_ou": null,
+        "mkt_ah": null,
+        "insight": "Expected goals: 2.03-1.39."
       },
       {
         "home": "Cerezo Osaka",
@@ -241,12 +398,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sat 12.12",
         "kickoff": "2026-12-12T05:00:00Z",
-        "lam": 0.93,
-        "mu": 1.82,
+        "lam": 0.94,
+        "mu": 1.81,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 0.93-1.82."
+        "insight": "Expected goals: 0.94-1.81."
       },
       {
         "home": "Shimizu S Pulse",
@@ -254,12 +411,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sat 12.12",
         "kickoff": "2026-12-12T05:00:00Z",
-        "lam": 0.73,
-        "mu": 1.46,
+        "lam": 0.74,
+        "mu": 1.5,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 0.73-1.46."
+        "insight": "Expected goals: 0.74-1.50."
       },
       {
         "home": "Gamba Osaka",
@@ -267,12 +424,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sat 12.12",
         "kickoff": "2026-12-12T07:00:00Z",
-        "lam": 1.41,
-        "mu": 0.82,
+        "lam": 1.35,
+        "mu": 0.8,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 1.41-0.82."
+        "insight": "Expected goals: 1.35-0.80."
       },
       {
         "home": "Yokohama F Marinos",
@@ -280,12 +437,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sun 12.13",
         "kickoff": "2026-12-13T04:00:00Z",
-        "lam": 1.77,
-        "mu": 0.91,
+        "lam": 1.83,
+        "mu": 0.94,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 1.77-0.91."
+        "insight": "Expected goals: 1.83-0.94."
       },
       {
         "home": "Fagiano Okayama",
@@ -293,12 +450,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sun 12.13",
         "kickoff": "2026-12-13T05:00:00Z",
-        "lam": 1.03,
-        "mu": 1.43,
+        "lam": 1.04,
+        "mu": 1.39,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 1.03-1.43."
+        "insight": "Expected goals: 1.04-1.39."
       },
       {
         "home": "Hiroshima Sanfrecce FC",
@@ -306,12 +463,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sun 12.13",
         "kickoff": "2026-12-13T05:00:00Z",
-        "lam": 1.65,
-        "mu": 1.07,
+        "lam": 1.7,
+        "mu": 1.08,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 1.65-1.07."
+        "insight": "Expected goals: 1.70-1.08."
       },
       {
         "home": "Avispa Fukuoka",
@@ -319,12 +476,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sun 12.13",
         "kickoff": "2026-12-13T06:00:00Z",
-        "lam": 0.76,
-        "mu": 1.41,
+        "lam": 0.73,
+        "mu": 1.38,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 0.76-1.41."
+        "insight": "Expected goals: 0.73-1.38."
       },
       {
         "home": "Urawa Red Diamonds",
@@ -332,12 +489,12 @@ window.SPORTS_DATA = {
         "league": "Japan",
         "date": "Sun 12.13",
         "kickoff": "2026-12-13T06:00:00Z",
-        "lam": 1.75,
-        "mu": 1.73,
+        "lam": 1.69,
+        "mu": 1.68,
         "mkt": null,
         "mkt_ou": null,
         "mkt_ah": null,
-        "insight": "Expected goals: 1.75-1.73."
+        "insight": "Expected goals: 1.69-1.68."
       }
     ]
   },
@@ -463,7 +620,7 @@ window.SPORTS_DATA = {
         "away": "Brisbane Lions",
         "league": "AFL",
         "date": "Fri 3.19",
-        "kickoff": "2027-03-19T08:40:00Z",
+        "kickoff": "2027-03-19T08:50:00Z",
         "insight": "Expected 92-86 (margin +5.8).",
         "base": [
           {
@@ -1343,8 +1500,8 @@ window.SPORTS_DATA = {
         "home": "Parramatta Eels",
         "away": "Gold Coast Titans",
         "league": "NRL",
-        "date": "Sun 2.28",
-        "kickoff": "2027-02-28T02:30:00Z",
+        "date": "Sat 2.27",
+        "kickoff": "2027-02-27T02:30:00Z",
         "insight": "Expected 28-22 (margin +6.2).",
         "base": [
           {
@@ -1353,13 +1510,11 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Parramatta Eels",
-                "p": 0.633,
-                "mkt": 1.67
+                "p": 0.633
               },
               {
                 "k": "Gold Coast Titans",
-                "p": 0.367,
-                "mkt": 2.18
+                "p": 0.367
               }
             ]
           }
@@ -1399,8 +1554,8 @@ window.SPORTS_DATA = {
         "home": "Melbourne Storm",
         "away": "Wests Tigers",
         "league": "NRL",
-        "date": "Sun 2.28",
-        "kickoff": "2027-02-28T04:30:00Z",
+        "date": "Sat 2.27",
+        "kickoff": "2027-02-27T04:30:00Z",
         "insight": "Expected 30-17 (margin +12.8).",
         "base": [
           {
@@ -1409,13 +1564,11 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Melbourne Storm",
-                "p": 0.758,
-                "mkt": 1.36
+                "p": 0.758
               },
               {
                 "k": "Wests Tigers",
-                "p": 0.242,
-                "mkt": 3.1
+                "p": 0.242
               }
             ]
           }
@@ -1571,7 +1724,7 @@ window.SPORTS_DATA = {
         "league": "NRL",
         "date": "Fri 3.05",
         "kickoff": "2027-03-05T09:00:00Z",
-        "insight": "Expected 24-27 (margin -3.0).",
+        "insight": "Expected 19-26 (margin -6.4).",
         "base": [
           {
             "name": "Moneyline",
@@ -1579,12 +1732,12 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "St George Illawarra Dragons",
-                "p": 0.434,
+                "p": 0.364,
                 "mkt": 1.68
               },
               {
                 "k": "North Queensland Cowboys",
-                "p": 0.566,
+                "p": 0.636,
                 "mkt": 2.14
               }
             ]
@@ -1596,12 +1749,12 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "St George Illawarra Dragons +3.0",
-                "p": 0.499
+                "k": "St George Illawarra Dragons +6.5",
+                "p": 0.503
               },
               {
-                "k": "North Queensland Cowboys -3.0",
-                "p": 0.501
+                "k": "North Queensland Cowboys -6.5",
+                "p": 0.497
               }
             ]
           },
@@ -1610,12 +1763,12 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "Over 51.0",
-                "p": 0.493
+                "k": "Over 44.5",
+                "p": 0.505
               },
               {
-                "k": "Under 51.0",
-                "p": 0.507
+                "k": "Under 44.5",
+                "p": 0.495
               }
             ]
           }
@@ -2175,7 +2328,7 @@ window.SPORTS_DATA = {
         "league": "NRL",
         "date": "Sun 3.14",
         "kickoff": "2027-03-14T07:15:00Z",
-        "insight": "Expected 29-22 (margin +6.7).",
+        "insight": "Expected 28-18 (margin +10.0).",
         "base": [
           {
             "name": "Moneyline",
@@ -2183,11 +2336,11 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "North Queensland Cowboys",
-                "p": 0.644
+                "p": 0.709
               },
               {
                 "k": "Gold Coast Titans",
-                "p": 0.356
+                "p": 0.291
               }
             ]
           }
@@ -2198,12 +2351,12 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "North Queensland Cowboys -6.5",
-                "p": 0.505
+                "k": "North Queensland Cowboys -10.0",
+                "p": 0.501
               },
               {
-                "k": "Gold Coast Titans +6.5",
-                "p": 0.495
+                "k": "Gold Coast Titans +10.0",
+                "p": 0.499
               }
             ]
           },
@@ -2212,12 +2365,12 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "Over 51.5",
-                "p": 0.506
+                "k": "Over 45.5",
+                "p": 0.502
               },
               {
-                "k": "Under 51.5",
-                "p": 0.494
+                "k": "Under 45.5",
+                "p": 0.498
               }
             ]
           }
@@ -2228,330 +2381,6 @@ window.SPORTS_DATA = {
   "kosar": {
     "label": "Basketball",
     "matches": [
-      {
-        "home": "Houston Rockets",
-        "away": "Phoenix Suns",
-        "league": "NBA",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T20:40:00Z",
-        "insight": "Expected 111-107 (margin +4.8).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Houston Rockets",
-                "p": 0.631
-              },
-              {
-                "k": "Phoenix Suns",
-                "p": 0.369
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Houston Rockets -5.0",
-                "p": 0.493
-              },
-              {
-                "k": "Phoenix Suns +5.0",
-                "p": 0.507
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 218.0",
-                "p": 0.496
-              },
-              {
-                "k": "Under 218.0",
-                "p": 0.504
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Utah Jazz",
-        "away": "Milwaukee Bucks",
-        "league": "NBA",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T22:10:00Z",
-        "insight": "Expected 120-121 (margin -0.6).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Utah Jazz",
-                "p": 0.484
-              },
-              {
-                "k": "Milwaukee Bucks",
-                "p": 0.516
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Utah Jazz +0.5",
-                "p": 0.498
-              },
-              {
-                "k": "Milwaukee Bucks -0.5",
-                "p": 0.502
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 240.5",
-                "p": 0.501
-              },
-              {
-                "k": "Under 240.5",
-                "p": 0.499
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Cleveland Cavaliers",
-        "away": "Orlando Magic",
-        "league": "NBA",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T23:10:00Z",
-        "insight": "Expected 117-114 (margin +3.3).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Cleveland Cavaliers",
-                "p": 0.592
-              },
-              {
-                "k": "Orlando Magic",
-                "p": 0.408
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Cleveland Cavaliers -3.5",
-                "p": 0.494
-              },
-              {
-                "k": "Orlando Magic +3.5",
-                "p": 0.506
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 231.0",
-                "p": 0.495
-              },
-              {
-                "k": "Under 231.0",
-                "p": 0.505
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "New York Knicks",
-        "away": "Washington Wizards",
-        "league": "NBA",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T23:10:00Z",
-        "insight": "Expected 126-106 (margin +20.1).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New York Knicks",
-                "p": 0.922
-              },
-              {
-                "k": "Washington Wizards",
-                "p": 0.078
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New York Knicks -20.0",
-                "p": 0.503
-              },
-              {
-                "k": "Washington Wizards +20.0",
-                "p": 0.497
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 231.0",
-                "p": 0.503
-              },
-              {
-                "k": "Under 231.0",
-                "p": 0.497
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Oklahoma City Thunder",
-        "away": "Los Angeles Lakers",
-        "league": "NBA",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T00:10:00Z",
-        "insight": "Expected 118-107 (margin +11.0).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Oklahoma City Thunder",
-                "p": 0.781
-              },
-              {
-                "k": "Los Angeles Lakers",
-                "p": 0.219
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Oklahoma City Thunder -11.0",
-                "p": 0.5
-              },
-              {
-                "k": "Los Angeles Lakers +11.0",
-                "p": 0.5
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 224.0",
-                "p": 0.503
-              },
-              {
-                "k": "Under 224.0",
-                "p": 0.497
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Denver Nuggets",
-        "away": "Sacramento Kings",
-        "league": "NBA",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T02:10:00Z",
-        "insight": "Expected 126-111 (margin +15.1).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Denver Nuggets",
-                "p": 0.857
-              },
-              {
-                "k": "Sacramento Kings",
-                "p": 0.143
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Denver Nuggets -15.0",
-                "p": 0.503
-              },
-              {
-                "k": "Sacramento Kings +15.0",
-                "p": 0.497
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 237.5",
-                "p": 0.502
-              },
-              {
-                "k": "Under 237.5",
-                "p": 0.498
-              }
-            ]
-          }
-        ]
-      },
       {
         "home": "Atlanta Hawks",
         "away": "Boston Celtics",
@@ -2665,734 +2494,6 @@ window.SPORTS_DATA = {
   "amfoci": {
     "label": "Am. football",
     "matches": [
-      {
-        "home": "Atlanta Falcons",
-        "away": "Detroit Lions",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:00:00Z",
-        "insight": "Expected 22-25 (margin -3.1).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Atlanta Falcons",
-                "p": 0.399,
-                "mkt": 3.03
-              },
-              {
-                "k": "Detroit Lions",
-                "p": 0.601,
-                "mkt": 1.41
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Atlanta Falcons +3.0",
-                "p": 0.496
-              },
-              {
-                "k": "Detroit Lions -3.0",
-                "p": 0.504
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 47.0",
-                "p": 0.506
-              },
-              {
-                "k": "Under 47.0",
-                "p": 0.494
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Chicago Bears",
-        "away": "Jacksonville Jaguars",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:00:00Z",
-        "insight": "Expected 25-26 (margin -0.8).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Chicago Bears",
-                "p": 0.474,
-                "mkt": 1.53
-              },
-              {
-                "k": "Jacksonville Jaguars",
-                "p": 0.526,
-                "mkt": 2.62
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Chicago Bears +1.0",
-                "p": 0.507
-              },
-              {
-                "k": "Jacksonville Jaguars -1.0",
-                "p": 0.493
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 50.0",
-                "p": 0.507
-              },
-              {
-                "k": "Under 50.0",
-                "p": 0.493
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Cleveland Browns",
-        "away": "Cincinnati Bengals",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:00:00Z",
-        "insight": "Expected 24-22 (margin +2.6).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Cleveland Browns",
-                "p": 0.584,
-                "mkt": 3.8
-              },
-              {
-                "k": "Cincinnati Bengals",
-                "p": 0.416,
-                "mkt": 1.29
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Cleveland Browns -2.5",
-                "p": 0.502
-              },
-              {
-                "k": "Cincinnati Bengals +2.5",
-                "p": 0.498
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 46.5",
-                "p": 0.497
-              },
-              {
-                "k": "Under 46.5",
-                "p": 0.503
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "New Orleans Saints",
-        "away": "Green Bay Packers",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:00:00Z",
-        "insight": "Expected 18-21 (margin -3.3).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New Orleans Saints",
-                "p": 0.393,
-                "mkt": 3.45
-              },
-              {
-                "k": "Green Bay Packers",
-                "p": 0.607,
-                "mkt": 1.33
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New Orleans Saints +3.5",
-                "p": 0.507
-              },
-              {
-                "k": "Green Bay Packers -3.5",
-                "p": 0.493
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 39.5",
-                "p": 0.496
-              },
-              {
-                "k": "Under 39.5",
-                "p": 0.504
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Tampa Bay Buccaneers",
-        "away": "Los Angeles Chargers",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:00:00Z",
-        "insight": "Expected 21-22 (margin -1.2).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Tampa Bay Buccaneers",
-                "p": 0.462,
-                "mkt": 1.29
-              },
-              {
-                "k": "Los Angeles Chargers",
-                "p": 0.538,
-                "mkt": 3.8
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Tampa Bay Buccaneers +1.0",
-                "p": 0.495
-              },
-              {
-                "k": "Los Angeles Chargers -1.0",
-                "p": 0.505
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 42.5",
-                "p": 0.505
-              },
-              {
-                "k": "Under 42.5",
-                "p": 0.495
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "New York Giants",
-        "away": "San Francisco 49ers",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:00:00Z",
-        "insight": "Expected 25-25 (margin -0.6).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New York Giants",
-                "p": 0.481,
-                "mkt": 3.25
-              },
-              {
-                "k": "San Francisco 49ers",
-                "p": 0.519,
-                "mkt": 1.36
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New York Giants +0.5",
-                "p": 0.498
-              },
-              {
-                "k": "San Francisco 49ers -0.5",
-                "p": 0.502
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 50.0",
-                "p": 0.495
-              },
-              {
-                "k": "Under 50.0",
-                "p": 0.505
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Tennessee Titans",
-        "away": "Washington Commanders",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T18:00:00Z",
-        "insight": "Expected 24-23 (margin +1.6).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Tennessee Titans",
-                "p": 0.552,
-                "mkt": 3.15
-              },
-              {
-                "k": "Washington Commanders",
-                "p": 0.448,
-                "mkt": 1.38
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Tennessee Titans -1.5",
-                "p": 0.503
-              },
-              {
-                "k": "Washington Commanders +1.5",
-                "p": 0.497
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 47.0",
-                "p": 0.496
-              },
-              {
-                "k": "Under 47.0",
-                "p": 0.504
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Arizona Cardinals",
-        "away": "Philadelphia Eagles",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T21:05:00Z",
-        "insight": "Expected 19-23 (margin -4.1).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Arizona Cardinals",
-                "p": 0.368,
-                "mkt": 2.82
-              },
-              {
-                "k": "Philadelphia Eagles",
-                "p": 0.632,
-                "mkt": 1.44
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Arizona Cardinals +4.0",
-                "p": 0.497
-              },
-              {
-                "k": "Philadelphia Eagles -4.0",
-                "p": 0.503
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 43.0",
-                "p": 0.493
-              },
-              {
-                "k": "Under 43.0",
-                "p": 0.507
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Denver Broncos",
-        "away": "Miami Dolphins",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T21:05:00Z",
-        "insight": "Expected 25-16 (margin +9.4).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Denver Broncos",
-                "p": 0.781,
-                "mkt": 1.08
-              },
-              {
-                "k": "Miami Dolphins",
-                "p": 0.219,
-                "mkt": 9.0
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Denver Broncos -9.5",
-                "p": 0.497
-              },
-              {
-                "k": "Miami Dolphins +9.5",
-                "p": 0.503
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 40.5",
-                "p": 0.501
-              },
-              {
-                "k": "Under 40.5",
-                "p": 0.499
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "New England Patriots",
-        "away": "Buffalo Bills",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T21:25:00Z",
-        "insight": "Expected 28-23 (margin +4.7).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New England Patriots",
-                "p": 0.651,
-                "mkt": 4.9
-              },
-              {
-                "k": "Buffalo Bills",
-                "p": 0.349,
-                "mkt": 1.2
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "New England Patriots -4.5",
-                "p": 0.507
-              },
-              {
-                "k": "Buffalo Bills +4.5",
-                "p": 0.493
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 50.5",
-                "p": 0.499
-              },
-              {
-                "k": "Under 50.5",
-                "p": 0.501
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Minnesota Vikings",
-        "away": "Carolina Panthers",
-        "league": "NFL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T21:25:00Z",
-        "insight": "Expected 21-14 (margin +6.9).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Minnesota Vikings",
-                "p": 0.714,
-                "mkt": 1.36
-              },
-              {
-                "k": "Carolina Panthers",
-                "p": 0.286,
-                "mkt": 3.3
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Minnesota Vikings -7.0",
-                "p": 0.495
-              },
-              {
-                "k": "Carolina Panthers +7.0",
-                "p": 0.505
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 35.5",
-                "p": 0.494
-              },
-              {
-                "k": "Under 35.5",
-                "p": 0.506
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Pittsburgh Steelers",
-        "away": "Houston Texans",
-        "league": "NFL",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T01:20:00Z",
-        "insight": "Expected 18-22 (margin -4.5).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Pittsburgh Steelers",
-                "p": 0.355,
-                "mkt": 2.3
-              },
-              {
-                "k": "Houston Texans",
-                "p": 0.645,
-                "mkt": 1.65
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Pittsburgh Steelers +4.5",
-                "p": 0.5
-              },
-              {
-                "k": "Houston Texans -4.5",
-                "p": 0.5
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 39.5",
-                "p": 0.502
-              },
-              {
-                "k": "Under 39.5",
-                "p": 0.498
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "Seattle Seahawks",
-        "away": "Dallas Cowboys",
-        "league": "NFL",
-        "date": "Tue 12.08",
-        "kickoff": "2026-12-08T01:15:00Z",
-        "insight": "Expected 35-20 (margin +14.2).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Seattle Seahawks",
-                "p": 0.879,
-                "mkt": 1.32
-              },
-              {
-                "k": "Dallas Cowboys",
-                "p": 0.121,
-                "mkt": 3.52
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Seattle Seahawks -14.0",
-                "p": 0.506
-              },
-              {
-                "k": "Dallas Cowboys +14.0",
-                "p": 0.494
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 55.0",
-                "p": 0.505
-              },
-              {
-                "k": "Under 55.0",
-                "p": 0.495
-              }
-            ]
-          }
-        ]
-      },
       {
         "home": "New England Patriots",
         "away": "Minnesota Vikings",
@@ -3988,6 +3089,60 @@ window.SPORTS_DATA = {
         ]
       },
       {
+        "home": "San Francisco 49ers",
+        "away": "Los Angeles Rams",
+        "league": "NFL",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T21:25:00Z",
+        "insight": "Expected 24-28 (margin -3.6).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "San Francisco 49ers",
+                "p": 0.383
+              },
+              {
+                "k": "Los Angeles Rams",
+                "p": 0.617
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "San Francisco 49ers +3.5",
+                "p": 0.496
+              },
+              {
+                "k": "Los Angeles Rams -3.5",
+                "p": 0.504
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 51.5",
+                "p": 0.5
+              },
+              {
+                "k": "Under 51.5",
+                "p": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      {
         "home": "Seattle Seahawks",
         "away": "New York Giants",
         "league": "NFL",
@@ -4155,24 +3310,24 @@ window.SPORTS_DATA = {
     "label": "Ice hockey",
     "matches": [
       {
-        "home": "Pittsburgh Penguins",
-        "away": "San Jose Sharks",
+        "home": "Carolina Hurricanes",
+        "away": "New York Rangers",
         "league": "NHL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T20:10:00Z",
-        "insight": "Expected 4-3 (margin +0.9).",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T00:07:00Z",
+        "insight": "Expected 4-3 (margin +1.0).",
         "base": [
           {
             "name": "Moneyline",
             "grid": "c2",
             "outs": [
               {
-                "k": "Pittsburgh Penguins",
-                "p": 0.642
+                "k": "Carolina Hurricanes",
+                "p": 0.654
               },
               {
-                "k": "San Jose Sharks",
-                "p": 0.358
+                "k": "New York Rangers",
+                "p": 0.346
               }
             ]
           }
@@ -4183,66 +3338,12 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "Pittsburgh Penguins -1.0",
-                "p": 0.484
+                "k": "Carolina Hurricanes -1.0",
+                "p": 0.496
               },
               {
-                "k": "San Jose Sharks +1.0",
-                "p": 0.516
-              }
-            ]
-          },
-          {
-            "name": "Total",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Over 7.0",
-                "p": 0.502
-              },
-              {
-                "k": "Under 7.0",
-                "p": 0.498
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "home": "St Louis Blues",
-        "away": "Nashville Predators",
-        "league": "NHL",
-        "date": "Sun 12.06",
-        "kickoff": "2026-12-06T22:10:00Z",
-        "insight": "Expected 3-3 (margin +0.1).",
-        "base": [
-          {
-            "name": "Moneyline",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "St Louis Blues",
-                "p": 0.517
-              },
-              {
-                "k": "Nashville Predators",
-                "p": 0.483
-              }
-            ]
-          }
-        ],
-        "extra": [
-          {
-            "name": "Spread",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "St Louis Blues -0.0",
-                "p": 0.517
-              },
-              {
-                "k": "Nashville Predators 0.0",
-                "p": 0.483
+                "k": "New York Rangers +1.0",
+                "p": 0.504
               }
             ]
           },
@@ -4252,35 +3353,35 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Over 6.0",
-                "p": 0.511
+                "p": 0.53
               },
               {
                 "k": "Under 6.0",
-                "p": 0.489
+                "p": 0.47
               }
             ]
           }
         ]
       },
       {
-        "home": "Chicago Blackhawks",
-        "away": "Edmonton Oilers",
+        "home": "Florida Panthers",
+        "away": "Boston Bruins",
         "league": "NHL",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T00:10:00Z",
-        "insight": "Expected 3-3 (margin -0.6).",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T00:08:00Z",
+        "insight": "Expected 3-3 (margin -0.3).",
         "base": [
           {
             "name": "Moneyline",
             "grid": "c2",
             "outs": [
               {
-                "k": "Chicago Blackhawks",
-                "p": 0.404
+                "k": "Florida Panthers",
+                "p": 0.452
               },
               {
-                "k": "Edmonton Oilers",
-                "p": 0.596
+                "k": "Boston Bruins",
+                "p": 0.548
               }
             ]
           }
@@ -4291,12 +3392,12 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "Chicago Blackhawks +0.5",
-                "p": 0.484
+                "k": "Florida Panthers +0.5",
+                "p": 0.532
               },
               {
-                "k": "Edmonton Oilers -0.5",
-                "p": 0.516
+                "k": "Boston Bruins -0.5",
+                "p": 0.468
               }
             ]
           },
@@ -4306,11 +3407,11 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Over 6.5",
-                "p": 0.476
+                "p": 0.49
               },
               {
                 "k": "Under 6.5",
-                "p": 0.524
+                "p": 0.51
               }
             ]
           }
@@ -4318,11 +3419,11 @@ window.SPORTS_DATA = {
       },
       {
         "home": "Montréal Canadiens",
-        "away": "Ottawa Senators",
+        "away": "Vegas Golden Knights",
         "league": "NHL",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T00:10:00Z",
-        "insight": "Expected 3-3 (margin +0.2).",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T00:09:00Z",
+        "insight": "Expected 3-3 (margin +0.1).",
         "base": [
           {
             "name": "Moneyline",
@@ -4330,11 +3431,11 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Montréal Canadiens",
-                "p": 0.533
+                "p": 0.522
               },
               {
-                "k": "Ottawa Senators",
-                "p": 0.467
+                "k": "Vegas Golden Knights",
+                "p": 0.478
               }
             ]
           }
@@ -4346,11 +3447,11 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Montréal Canadiens -0.0",
-                "p": 0.533
+                "p": 0.522
               },
               {
-                "k": "Ottawa Senators 0.0",
-                "p": 0.467
+                "k": "Vegas Golden Knights 0.0",
+                "p": 0.478
               }
             ]
           },
@@ -4360,35 +3461,35 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Over 6.5",
-                "p": 0.473
+                "p": 0.472
               },
               {
                 "k": "Under 6.5",
-                "p": 0.527
+                "p": 0.528
               }
             ]
           }
         ]
       },
       {
-        "home": "Anaheim Ducks",
-        "away": "Winnipeg Jets",
+        "home": "Ottawa Senators",
+        "away": "Anaheim Ducks",
         "league": "NHL",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T01:10:00Z",
-        "insight": "Expected 3-3 (margin +0.2).",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T00:10:00Z",
+        "insight": "Expected 4-3 (margin +0.6).",
         "base": [
           {
             "name": "Moneyline",
             "grid": "c2",
             "outs": [
+              {
+                "k": "Ottawa Senators",
+                "p": 0.589
+              },
               {
                 "k": "Anaheim Ducks",
-                "p": 0.54
-              },
-              {
-                "k": "Winnipeg Jets",
-                "p": 0.46
+                "p": 0.411
               }
             ]
           }
@@ -4399,12 +3500,120 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "Anaheim Ducks -0.0",
-                "p": 0.54
+                "k": "Ottawa Senators -0.5",
+                "p": 0.51
               },
               {
-                "k": "Winnipeg Jets 0.0",
-                "p": 0.46
+                "k": "Anaheim Ducks +0.5",
+                "p": 0.49
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 7.0",
+                "p": 0.459
+              },
+              {
+                "k": "Under 7.0",
+                "p": 0.541
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "Winnipeg Jets",
+        "away": "Philadelphia Flyers",
+        "league": "NHL",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T00:10:00Z",
+        "insight": "Expected 3-3 (margin -0.3).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Winnipeg Jets",
+                "p": 0.445
+              },
+              {
+                "k": "Philadelphia Flyers",
+                "p": 0.555
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Winnipeg Jets +0.5",
+                "p": 0.526
+              },
+              {
+                "k": "Philadelphia Flyers -0.5",
+                "p": 0.474
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 5.5",
+                "p": 0.526
+              },
+              {
+                "k": "Under 5.5",
+                "p": 0.474
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "Pittsburgh Penguins",
+        "away": "Chicago Blackhawks",
+        "league": "NHL",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T00:40:00Z",
+        "insight": "Expected 4-3 (margin +1.1).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Pittsburgh Penguins",
+                "p": 0.671
+              },
+              {
+                "k": "Chicago Blackhawks",
+                "p": 0.329
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Pittsburgh Penguins -1.0",
+                "p": 0.516
+              },
+              {
+                "k": "Chicago Blackhawks +1.0",
+                "p": 0.484
               }
             ]
           },
@@ -4414,35 +3623,35 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Over 6.5",
-                "p": 0.514
+                "p": 0.472
               },
               {
                 "k": "Under 6.5",
-                "p": 0.486
+                "p": 0.528
               }
             ]
           }
         ]
       },
       {
-        "home": "Seattle Kraken",
-        "away": "Buffalo Sabres",
+        "home": "Minnesota Wild",
+        "away": "Edmonton Oilers",
         "league": "NHL",
-        "date": "Mon 12.07",
-        "kickoff": "2026-12-07T01:10:00Z",
-        "insight": "Expected 3-4 (margin -0.9).",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T01:08:00Z",
+        "insight": "Expected 4-3 (margin +0.4).",
         "base": [
           {
             "name": "Moneyline",
             "grid": "c2",
             "outs": [
               {
-                "k": "Seattle Kraken",
-                "p": 0.365
+                "k": "Minnesota Wild",
+                "p": 0.571
               },
               {
-                "k": "Buffalo Sabres",
-                "p": 0.635
+                "k": "Edmonton Oilers",
+                "p": 0.429
               }
             ]
           }
@@ -4453,12 +3662,66 @@ window.SPORTS_DATA = {
             "grid": "c2",
             "outs": [
               {
-                "k": "Seattle Kraken +1.0",
-                "p": 0.523
+                "k": "Minnesota Wild -0.5",
+                "p": 0.491
               },
               {
-                "k": "Buffalo Sabres -1.0",
-                "p": 0.477
+                "k": "Edmonton Oilers +0.5",
+                "p": 0.509
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 7.0",
+                "p": 0.468
+              },
+              {
+                "k": "Under 7.0",
+                "p": 0.532
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "St Louis Blues",
+        "away": "Colorado Avalanche",
+        "league": "NHL",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T01:09:00Z",
+        "insight": "Expected 2-4 (margin -1.2).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "St Louis Blues",
+                "p": 0.312
+              },
+              {
+                "k": "Colorado Avalanche",
+                "p": 0.688
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "St Louis Blues +1.0",
+                "p": 0.466
+              },
+              {
+                "k": "Colorado Avalanche -1.0",
+                "p": 0.534
               }
             ]
           },
@@ -4468,11 +3731,281 @@ window.SPORTS_DATA = {
             "outs": [
               {
                 "k": "Over 6.0",
-                "p": 0.527
+                "p": 0.488
               },
               {
                 "k": "Under 6.0",
-                "p": 0.473
+                "p": 0.512
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "Calgary Flames",
+        "away": "Nashville Predators",
+        "league": "NHL",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T01:10:00Z",
+        "insight": "Expected 3-3 (margin -0.3).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Calgary Flames",
+                "p": 0.451
+              },
+              {
+                "k": "Nashville Predators",
+                "p": 0.549
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Calgary Flames +0.5",
+                "p": 0.531
+              },
+              {
+                "k": "Nashville Predators -0.5",
+                "p": 0.469
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 6.0",
+                "p": 0.469
+              },
+              {
+                "k": "Under 6.0",
+                "p": 0.531
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "San Jose Sharks",
+        "away": "Seattle Kraken",
+        "league": "NHL",
+        "date": "Wed 12.09",
+        "kickoff": "2026-12-09T03:10:00Z",
+        "insight": "Expected 3-3 (margin +0.0).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "San Jose Sharks",
+                "p": 0.503
+              },
+              {
+                "k": "Seattle Kraken",
+                "p": 0.497
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "San Jose Sharks -0.0",
+                "p": 0.503
+              },
+              {
+                "k": "Seattle Kraken 0.0",
+                "p": 0.497
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 6.5",
+                "p": 0.458
+              },
+              {
+                "k": "Under 6.5",
+                "p": 0.542
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "New Jersey Devils",
+        "away": "Detroit Red Wings",
+        "league": "NHL",
+        "date": "Thu 12.10",
+        "kickoff": "2026-12-10T00:10:00Z",
+        "insight": "Expected 3-3 (margin +0.0).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "New Jersey Devils",
+                "p": 0.5
+              },
+              {
+                "k": "Detroit Red Wings",
+                "p": 0.5
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "New Jersey Devils -0.0",
+                "p": 0.5
+              },
+              {
+                "k": "Detroit Red Wings 0.0",
+                "p": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 5.5",
+                "p": 0.532
+              },
+              {
+                "k": "Under 5.5",
+                "p": 0.468
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "Dallas Stars",
+        "away": "Toronto Maple Leafs",
+        "league": "NHL",
+        "date": "Thu 12.10",
+        "kickoff": "2026-12-10T00:40:00Z",
+        "insight": "Expected 4-3 (margin +1.1).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Dallas Stars",
+                "p": 0.667
+              },
+              {
+                "k": "Toronto Maple Leafs",
+                "p": 0.333
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Dallas Stars -1.0",
+                "p": 0.511
+              },
+              {
+                "k": "Toronto Maple Leafs +1.0",
+                "p": 0.489
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 6.5",
+                "p": 0.539
+              },
+              {
+                "k": "Under 6.5",
+                "p": 0.461
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "home": "Los Angeles Kings",
+        "away": "San Jose Sharks",
+        "league": "NHL",
+        "date": "Thu 12.10",
+        "kickoff": "2026-12-10T02:40:00Z",
+        "insight": "Expected 3-3 (margin +0.3).",
+        "base": [
+          {
+            "name": "Moneyline",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Los Angeles Kings",
+                "p": 0.552
+              },
+              {
+                "k": "San Jose Sharks",
+                "p": 0.448
+              }
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "name": "Spread",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Los Angeles Kings -0.5",
+                "p": 0.472
+              },
+              {
+                "k": "San Jose Sharks +0.5",
+                "p": 0.528
+              }
+            ]
+          },
+          {
+            "name": "Total",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Over 6.0",
+                "p": 0.507
+              },
+              {
+                "k": "Under 6.0",
+                "p": 0.493
               }
             ]
           }
@@ -4484,11 +4017,61 @@ window.SPORTS_DATA = {
     "label": "MMA",
     "matches": [
       {
+        "home": "Angela Hill",
+        "away": "Shanelle Dyer",
+        "league": "UFC",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T22:45:00Z",
+        "insight": "Elo: 50% / 50%.",
+        "base": [
+          {
+            "name": "Match winner",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Angela Hill",
+                "p": 0.503
+              },
+              {
+                "k": "Shanelle Dyer",
+                "p": 0.497
+              }
+            ]
+          }
+        ],
+        "extra": []
+      },
+      {
+        "home": "Malcolm Wellmaker",
+        "away": "John Yannis",
+        "league": "UFC",
+        "date": "Sat 12.12",
+        "kickoff": "2026-12-12T23:15:00Z",
+        "insight": "Elo: 51% / 49%.",
+        "base": [
+          {
+            "name": "Match winner",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "Malcolm Wellmaker",
+                "p": 0.509
+              },
+              {
+                "k": "John Yannis",
+                "p": 0.491
+              }
+            ]
+          }
+        ],
+        "extra": []
+      },
+      {
         "home": "Jacqueline Cavalcanti",
         "away": "Michelle Montague",
         "league": "UFC",
         "date": "Sat 12.12",
-        "kickoff": "2026-12-12T22:45:00Z",
+        "kickoff": "2026-12-12T23:45:00Z",
         "insight": "Elo: 51% / 49%.",
         "base": [
           {
@@ -4512,8 +4095,8 @@ window.SPORTS_DATA = {
         "home": "Chris Padilla",
         "away": "Chase Hooper",
         "league": "UFC",
-        "date": "Sat 12.12",
-        "kickoff": "2026-12-12T23:00:00Z",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T00:00:00Z",
         "insight": "Elo: 52% / 48%.",
         "base": [
           {
@@ -4537,8 +4120,8 @@ window.SPORTS_DATA = {
         "home": "Chris Gutierrez",
         "away": "Cody Haddon",
         "league": "UFC",
-        "date": "Sat 12.12",
-        "kickoff": "2026-12-12T23:00:00Z",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T00:00:00Z",
         "insight": "Elo: 49% / 51%.",
         "base": [
           {
@@ -4559,86 +4142,11 @@ window.SPORTS_DATA = {
         "extra": []
       },
       {
-        "home": "Angela Hill",
-        "away": "Shanelle Dyer",
-        "league": "UFC",
-        "date": "Sun 12.13",
-        "kickoff": "2026-12-13T02:00:00Z",
-        "insight": "Elo: 50% / 50%.",
-        "base": [
-          {
-            "name": "Match winner",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Angela Hill",
-                "p": 0.503
-              },
-              {
-                "k": "Shanelle Dyer",
-                "p": 0.497
-              }
-            ]
-          }
-        ],
-        "extra": []
-      },
-      {
-        "home": "King Green",
-        "away": "Jared Gordon",
-        "league": "UFC",
-        "date": "Sun 12.13",
-        "kickoff": "2026-12-13T02:00:00Z",
-        "insight": "Elo: 53% / 47%.",
-        "base": [
-          {
-            "name": "Match winner",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "King Green",
-                "p": 0.533
-              },
-              {
-                "k": "Jared Gordon",
-                "p": 0.467
-              }
-            ]
-          }
-        ],
-        "extra": []
-      },
-      {
-        "home": "Malcolm Wellmaker",
-        "away": "John Yannis",
-        "league": "UFC",
-        "date": "Sun 12.13",
-        "kickoff": "2026-12-13T02:00:00Z",
-        "insight": "Elo: 51% / 49%.",
-        "base": [
-          {
-            "name": "Match winner",
-            "grid": "c2",
-            "outs": [
-              {
-                "k": "Malcolm Wellmaker",
-                "p": 0.509
-              },
-              {
-                "k": "John Yannis",
-                "p": 0.491
-              }
-            ]
-          }
-        ],
-        "extra": []
-      },
-      {
         "home": "Kyler Phillips",
         "away": "Ethyn Ewing",
         "league": "UFC",
         "date": "Sun 12.13",
-        "kickoff": "2026-12-13T02:15:00Z",
+        "kickoff": "2026-12-13T01:45:00Z",
         "insight": "Elo: 49% / 51%.",
         "base": [
           {
@@ -4652,6 +4160,31 @@ window.SPORTS_DATA = {
               {
                 "k": "Ethyn Ewing",
                 "p": 0.511
+              }
+            ]
+          }
+        ],
+        "extra": []
+      },
+      {
+        "home": "King Green",
+        "away": "Jared Gordon",
+        "league": "UFC",
+        "date": "Sun 12.13",
+        "kickoff": "2026-12-13T02:45:00Z",
+        "insight": "Elo: 53% / 47%.",
+        "base": [
+          {
+            "name": "Match winner",
+            "grid": "c2",
+            "outs": [
+              {
+                "k": "King Green",
+                "p": 0.533
+              },
+              {
+                "k": "Jared Gordon",
+                "p": 0.467
               }
             ]
           }
